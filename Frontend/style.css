@@ -1,8 +1,4 @@
-h1{
+#heading{
     color: red;
-}
-p{
-  
-    color: green;
-    background-color: gray;
+    background-color: red;
 }
